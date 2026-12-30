@@ -1,0 +1,166 @@
+robot,end,crash_day,cause,dollars_left_of_10000,trades
+2,"running, less than $10,000",,,8294,902
+12,"running, more than $10,000",,,43619,8059
+53,never traded,,,10000,0
+54,never traded,,,10000,0
+58,crashed,2021-01-29,too big,189,1
+63,never traded,,,10000,0
+66,never traded,,,10000,0
+95,never traded,,,10000,0
+103,"running, less than $10,000",,,9750,5328
+107,"running, less than $10,000",,,6014,949
+109,"running, more than $10,000",,,12708,1146
+110,crashed,2021-02-01,bled out,303,965
+112,"running, less than $10,000",,,9105,685
+115,never traded,,,10000,0
+118,"running, more than $10,000",,,10136,236
+127,"running, less than $10,000",,,9802,3014
+134,"running, less than $10,000",,,9194,12654
+140,crashed,2021-09-28,more after a loss,0,99
+164,"running, more than $10,000",,,10456,1129
+167,"running, less than $10,000",,,9998,70
+171,"running, less than $10,000",,,7308,3714
+190,crashed,2021-01-21,bled out,256,861
+192,never traded,,,10000,0
+212,"running, less than $10,000",,,9071,2665
+235,crashed,2025-06-13,no stop loss,0,571
+241,"running, more than $10,000",,,16082,237
+243,never traded,,,10000,0
+249,"running, more than $10,000",,,64432,1425
+268,crashed,2021-02-26,piled trades,0,4565
+272,crashed,2021-02-26,piled trades,0,3154
+284,"running, less than $10,000",,,9673,82
+289,crashed,2026-02-02,piled trades,0,15429
+290,crashed,2021-03-30,piled trades,0,1837
+295,never traded,,,10000,0
+301,never traded,,,10000,0
+308,crashed,2021-02-04,piled trades,0,260
+312,"running, less than $10,000",,,8608,498
+315,crashed,2021-05-26,piled trades,0,4801
+317,never traded,,,10000,0
+325,"running, more than $10,000",,,11256,62
+327,crashed,2021-01-18,piled trades,0,692
+331,"running, more than $10,000",,,11257,359
+336,crashed,2024-10-11,no stop loss,0,2427
+342,"running, less than $10,000",,,8537,3623
+347,"running, more than $10,000",,,11303,189
+349,crashed,2026-01-29,piled trades,0,26994
+351,"running, less than $10,000",,,9999,960
+357,crashed,2025-08-13,bled out,3882,2647
+358,crashed,2022-10-20,piled trades,2997,2940
+360,crashed,2021-02-18,bled out,582,837
+380,crashed,2021-09-14,bled out,614,719
+386,crashed,2022-10-10,no stop loss,2,314
+395,crashed,2021-01-08,no stop loss,0,2
+397,crashed,2021-08-12,bled out,441,5987
+412,crashed,2022-03-02,bled out,1624,25194
+419,crashed,2024-08-21,bled out,97,9468
+426,"running, less than $10,000",,,9937,49
+427,crashed,2021-01-06,bled out,2530,206
+433,crashed,2023-01-16,bled out,87,5021
+437,never traded,,,10000,0
+442,never traded,,,10000,0
+446,crashed,2023-08-22,bled out,4015,1702
+450,crashed,2022-03-18,bled out,67,1276
+453,"running, more than $10,000",,,10007,10
+454,"running, less than $10,000",,,7386,3262
+458,"running, more than $10,000",,,93950361,12473
+461,crashed,2021-03-09,piled trades,54,3132
+463,crashed,2021-01-04,piled trades,910,1392
+467,crashed,2021-01-06,piled trades,0,841
+477,crashed,2022-04-11,no stop loss,20,983
+501,never traded,,,10000,0
+512,"running, less than $10,000",,,7943,32
+532,crashed,2021-01-06,more after a loss,0,342
+537,crashed,2021-01-06,piled trades,468,5
+541,"running, less than $10,000",,,7750,330
+550,"running, more than $10,000",,,42222,2533
+554,"running, less than $10,000",,,9889,3332
+557,never traded,,,10000,0
+564,crashed,2023-05-04,bled out,2450,166
+566,crashed,2021-04-23,bled out,60,10043
+568,"running, more than $10,000",,,20471982,4357
+569,crashed,2021-05-17,bled out,398,1247
+580,"running, more than $10,000",,,10323,5785
+583,never traded,,,10000,0
+591,crashed,2022-03-08,piled trades,0,61
+601,crashed,2021-11-18,piled trades,2124,35300
+606,crashed,2024-02-05,bled out,2313,580
+608,crashed,2021-01-12,too big,0,20
+610,"running, less than $10,000",,,8969,376
+616,"running, less than $10,000",,,9528,986
+628,never traded,,,10000,0
+632,"running, more than $10,000",,,147543,25629
+633,"running, less than $10,000",,,8939,708
+636,"running, less than $10,000",,,9275,191
+643,never traded,,,10000,0
+653,crashed,2023-11-20,bled out,3223,13604
+654,"running, less than $10,000",,,9485,8294
+657,"running, less than $10,000",,,9527,8280
+660,crashed,2021-06-18,piled trades,0,630
+679,crashed,2026-06-25,bled out,4412,4574
+685,never traded,,,10000,0
+687,crashed,2025-03-14,no stop loss,3607,1539
+689,never traded,,,10000,0
+690,never traded,,,10000,0
+695,crashed,2022-03-10,piled trades,1,9110
+708,crashed,2021-01-05,piled trades,15,2314
+710,crashed,2023-04-24,bled out,73,9531
+711,crashed,2023-04-27,bled out,74,9520
+715,crashed,2024-06-05,bled out,800,377
+724,"running, more than $10,000",,,1204343,25555
+734,"running, more than $10,000",,,23257493,7628
+744,crashed,2021-01-04,bled out,3,5549
+747,"running, more than $10,000",,,16191,526
+751,"running, more than $10,000",,,12266,7
+754,crashed,2025-03-03,bled out,0,2614
+763,crashed,2021-01-05,piled trades,37,43665
+779,"running, more than $10,000",,,41785,1955
+784,never traded,,,10000,0
+791,crashed,2021-02-26,too big,0,3
+793,crashed,2021-11-23,bled out,59,12309
+801,crashed,2022-12-15,bled out,41,14431
+812,crashed,2024-03-05,no stop loss,2922,2570
+816,crashed,2026-02-02,bled out,4537,1003
+818,"running, more than $10,000",,,19048,828
+819,crashed,2021-04-21,bled out,288,804
+821,crashed,2023-06-14,bled out,1826,1269
+822,crashed,2025-05-29,bled out,4747,2166
+824,"running, less than $10,000",,,9720,419
+840,crashed,2021-01-04,piled trades,34,2228
+843,crashed,2022-09-05,bled out,45,16900
+849,never traded,,,10000,0
+850,"running, more than $10,000",,,10589,482
+851,"running, more than $10,000",,,10591,482
+854,crashed,2021-06-17,piled trades,0,1751
+860,never traded,,,10000,0
+872,"running, less than $10,000",,,9948,1516
+873,never traded,,,10000,0
+885,crashed,2024-12-12,bled out,2439,8994
+887,crashed,2023-01-19,bled out,2164,12484
+893,crashed,2021-01-08,no stop loss,0,1
+894,crashed,2024-01-12,bled out,3457,1577
+895,"running, less than $10,000",,,9261,358
+902,never traded,,,10000,0
+905,crashed,2021-11-02,bled out,0,2323
+927,never traded,,,10000,0
+936,"running, more than $10,000",,,11018,2896
+944,"running, less than $10,000",,,8555,30
+945,crashed,2021-01-11,bled out,3,130
+948,"running, more than $10,000",,,10308,2650
+950,crashed,2022-06-10,bled out,0,5915
+956,crashed,2024-09-23,no stop loss,1917,1631
+964,never traded,,,10000,0
+984,"running, less than $10,000",,,9988,3
+990,"running, more than $10,000",,,19600,673
+991,crashed,2025-04-22,no stop loss,0,301
+994,"running, less than $10,000",,,9080,23571
+996,"running, less than $10,000",,,8685,428
+1002,crashed,2023-06-08,no stop loss,3835,870
+1007,"running, more than $10,000",,,10008,38
+1012,never traded,,,10000,0
+1013,never traded,,,10000,0
+1014,never traded,,,10000,0
+1024,crashed,2021-01-04,piled trades,120,847
+1027,"running, more than $10,000",,,24801,988
+1028,"running, more than $10,000",,,49623,3502
