@@ -1,10 +1,10 @@
-# The JOSH crash test: 422 free MetaTrader 5 robots, six years of gold
+# The JOSH crash test: 436 free MetaTrader 5 robots, six years of gold
 
 We take free trading robots (Expert Advisors) whose makers share the source code, and run every one of them through the same six years in MetaTrader 5's own Strategy Tester. This is the table, one line per robot.
 
 ![A robot after the wall](img/hall.jpg)
 
-**422 robots so far, and the table grows while the test machine works through its pile. 179 of the 348 that traded crashed. 169 were still running at the end, and 89 of those had more than they started with. 74 never made a trade.**
+**436 robots so far, and the table grows while the test machine works through its pile. 185 of the 361 that traded crashed. 176 were still running at the end, and 92 of those had more than they started with. 75 never made a trade.**
 
 The interactive version, where every face goes dark on the day its account died: [joshautomated.com/crash-test](https://joshautomated.com/crash-test). You can send your own robot there, free.
 
@@ -12,9 +12,9 @@ The interactive version, where every face goes dark on the day its account died:
 
 | Cause | Robots | Of all crashes |
 |---|---|---|
-| bled out | 73 | 41 % |
-| piled trades | 58 | 32 % |
-| no stop loss | 35 | 20 % |
+| bled out | 76 | 41 % |
+| piled trades | 60 | 32 % |
+| no stop loss | 36 | 19 % |
 | too big | 7 | 4 % |
 | more after a loss | 6 | 3 % |
 
@@ -24,12 +24,12 @@ The interactive version, where every face goes dark on the day its account died:
 |---|---|
 | 4 January 2021 | 12 |
 | 5 January 2021 | 8 |
+| 26 February 2021 | 7 |
 | 6 January 2021 | 7 |
-| 26 February 2021 | 6 |
 | 8 January 2021 | 6 |
+| 18 January 2021 | 4 |
 | 7 January 2021 | 4 |
 | 2 February 2026 | 3 |
-| 11 January 2021 | 3 |
 
 ## The exam
 
